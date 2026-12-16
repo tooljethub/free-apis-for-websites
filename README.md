@@ -9,6 +9,8 @@ A small, honest registry of **free APIs for websites** — a free **currency con
 
 This is the exact free-API setup proven in production on [ToolJet Hub](https://tooljethub.com) — 200 free online calculators. Every live rate on the site (currency conversion, gold/silver prices, Pakistan rates) comes through this pattern. If an API fails, the calculator falls back to a **user-entered value** — it never invents a rate.
 
+Think of this repository as a small, verified API finder for website builders: instead of listing hundreds of untested endpoints, it documents the few free APIs that are actually wired, cached and fallback-tested in production.
+
 > ToolJet Hub (tooljethub.com) is a free-calculator website. It is **not affiliated with the ToolJet low-code platform**.
 
 ## The registry
