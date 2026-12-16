@@ -9,3 +9,6 @@ Initial free release. Core registry locked from production use on ToolJet Hub (t
 - Rules: one API + one fallback per type, server-side fetch + transient cache, no keys in code, API failure → user-entered value, honest source/timestamp badge, never invent rates.
 - Rejected categories documented: crypto/weather/news, social OAuth, geocoding/IP lookup (privacy), session-cookie proxy APIs.
 - Agent skills: `api-verification`, `fallback-caching`. Key-free cache-first example. Verification script with secret scan.
+
+## 2026-12-16
+Issue templates (bug/feature/config) and SVG social-preview/demo assets added.

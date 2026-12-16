@@ -1,0 +1,15 @@
+name: Bug report
+description: Something is broken or wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: Exact steps, expected vs actual. Never paste passwords, API keys or tokens.}
+    validations: {required: true}
+  - type: input
+    id: where
+    attributes: {label: Where? (repo file / page URL / tool name)}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Evidence, description: Screenshot, score, date/time and source. No invented numbers.}

@@ -1,0 +1,12 @@
+name: Feature request
+description: Suggest an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: Idea, description: What should it do, and who benefits?}
+    validations: {required: true}
+  - type: textarea
+    id: safety
+    attributes: {label: Safety / legality, description: Official APIs only, no spam, no fake engagement, no secrets in code.}
+    validations: {required: true}

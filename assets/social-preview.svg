@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <rect width="1280" height="640" fill="#f8fafc"/>
+  <rect x="48" y="48" width="1184" height="544" rx="28" fill="#ffffff" stroke="#2563eb" stroke-width="6"/>
+  <rect x="48" y="48" width="1184" height="18" rx="9" fill="#d4a017"/>
+  <text x="96" y="190" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#d4a017">TOOLJETHUB.COM</text>
+  <text x="96" y="290" font-family="Arial, sans-serif" font-size="64" font-weight="bold" fill="#0f172a">Free APIs for Websites</text>
+  <text x="96" y="370" font-family="Arial, sans-serif" font-size="34" fill="#334155">Currency, exchange-rate and gold-price APIs with fallback and caching</text>
+  <text x="96" y="480" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#2563eb">Free - No sign-up - github.com/tooljethub/free-apis-for-websites</text>
+</svg>
