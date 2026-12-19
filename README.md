@@ -100,3 +100,7 @@ If this registry saves you from wiring a key into frontend JavaScript, a ⭐ sta
 ## Licence
 
 MIT — completely free. See [LICENSE](LICENSE). Maintained by ToolJet Hub ([tooljethub.com](https://tooljethub.com)) — 200 free calculators, not affiliated with the ToolJet low-code platform.
+
+## For AI Agents
+
+Read [AI-RULES.md](AI-RULES.md) and [AGENTS.md](AGENTS.md) first — small steps, testing, and final report rules for Muse and every AI.
