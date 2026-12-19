@@ -88,3 +88,9 @@ Every task ends with a short honest report: what was done, exact counts (done / 
 - Short, plain, exact counts. Own mistakes plainly the first time. Confirm a priority change in one line, move, and record the deferred queue visibly.
 - Mid-work additions: record them, let running work finish, then take them one by one in the owner's sequence.
 - "Save only" means save and do not apply until the owner says the set is complete.
+
+## 13. Strict SEO/AEO/GEO rule — GSC long-tail keyword mining (mandatory, daily)
+- In **every** website check and **every daily audit-and-fix run**, mine Google Search Console for long-tail queries Google already gives us: Performance -> Search results -> Add filter -> Query -> Custom (regex) `^([^ ]+ ){3,}[^ ]+$` (queries of 4+ words). Full method: `docs/gsc-long-tail-regex-strict-rule.md`.
+- Prioritise high-impression, position ~4-20, low-CTR queries; improve the existing page Google already matches — natural phrasing in title/H1/intro/relevant H2/FAQ only where truthful, direct AEO answer up top, citable GEO facts/entities, natural internal links. One primary keyword = one page; fix cannibalisation instead of optimising duplicates.
+- Log baseline (query, page, impressions, CTR, position, change, date), re-measure in 7-10 days, keep/refine/revert by data. Report found/selected/changed/owed with exact counts in the daily audit. If GSC access/quota blocks this step, report it as unverified — never invent queries or numbers, never guarantee ranking/traffic/income.
+- Never keyword-stuff, never thin duplicate pages, never copied competitor text. Backup first, one writer, purge, live-verify before claiming done.
