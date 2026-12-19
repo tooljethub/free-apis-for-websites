@@ -7,9 +7,11 @@
 
 A small, honest registry of **free APIs for websites** — a free **currency converter API** and **exchange rate API** for live FX rates, a free **gold price API** (gold and silver), and Pakistan rates (gold, USD/PKR, petrol) — with exactly **one primary API + one fallback per type**, server-side caching, and **no API keys in code**.
 
-This is the exact free-API setup proven in production on [ToolJet Hub](https://tooljethub.com) — 200 free online calculators. Every live rate on the site (currency conversion, gold/silver prices, Pakistan rates) comes through this pattern. If an API fails, the calculator falls back to a **user-entered value** — it never invents a rate.
+This is the exact free-API setup proven in production on [ToolJet Hub](https://tooljethub.com) — 200+ free online calculators. Every live rate on the site (currency conversion, gold/silver prices, Pakistan rates) comes through this pattern. If an API fails, the calculator falls back to a **user-entered value** — it never invents a rate.
 
 Think of this repository as a small, verified API finder for website builders: instead of listing hundreds of untested endpoints, it documents the few free APIs that are actually wired, cached and fallback-tested in production.
+
+Keywords: free APIs for websites, public APIs, no API key API, currency converter API, exchange rate API, free gold price API, API key security, API proxy server, CORS fix, rate limit handling, API caching, API fallback, agent-ready API catalog, llms.txt APIs.
 
 > ToolJet Hub (tooljethub.com) is a free-calculator website. It is **not affiliated with the ToolJet low-code platform**.
 
@@ -76,6 +78,7 @@ Two installable skills for AI agents (Muse, ChatGPT, Gemini, Claude and others) 
 - [docs/caching-fallback.md](docs/caching-fallback.md) — cache TTLs, the fallback chain, badge wording, WordPress transient pseudocode.
 - [docs/rejected-apis.md](docs/rejected-apis.md) — categories we rejected and the reasoning.
 - [docs/publish-checklist.md](docs/publish-checklist.md) — pre-publish checks, exact GitHub description and topics.
+- [docs/free-apis-34-tricks-agent-team-2026-12-20.md](docs/free-apis-34-tricks-agent-team-2026-12-20.md) — 34 researched free-API tricks (Google + YouTube), keyword families, agent/subagent division, nonstop-work and testing-loop rules.
 
 ## FAQ
 
@@ -99,7 +102,7 @@ If this registry saves you from wiring a key into frontend JavaScript, a ⭐ sta
 
 ## Licence
 
-MIT — completely free. See [LICENSE](LICENSE). Maintained by ToolJet Hub ([tooljethub.com](https://tooljethub.com)) — 200 free calculators, not affiliated with the ToolJet low-code platform.
+MIT — completely free. See [LICENSE](LICENSE). Maintained by ToolJet Hub ([tooljethub.com](https://tooljethub.com)) — 200+ free calculators, not affiliated with the ToolJet low-code platform.
 
 ## For AI Agents
 
@@ -130,4 +133,4 @@ Keywords people search for: free APIs, currency API, exchange rate API, gold pri
 
 If this saved you time, a ⭐ star helps other builders find it — earned only, never bought or faked. Issues and pull requests welcome.
 
-Live example: [ToolJet Hub — 200 free calculators](https://tooljethub.com)
+Live example: [ToolJet Hub — 200+ free calculators](https://tooljethub.com)
