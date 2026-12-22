@@ -1,0 +1,11 @@
+# Free Dependabot version updates (GitHub native).
+# Keeps the GitHub Actions used in this repository up to date.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 3
+    commit-message:
+      prefix: "ci"

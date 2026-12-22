@@ -1,18 +1,61 @@
-# CodeRabbit configuration — calm, English, non-blocking first review.
-# Free-plan friendly: no assertive profile, no change requests forced.
+# CodeRabbit configuration for Free APIs for Websites (ToolJet Hub).
+# Takes effect on pull requests only when the owner installs the
+# CodeRabbit GitHub App: https://github.com/apps/coderabbitai
+# Public repositories get free reviews; config alone runs nothing.
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 language: "en-US"
+tone_instructions: "Be direct and specific; show the exact fix. Prioritise security, wrong numbers and broken links over style. Public text is English only. Never suggest invented statistics or ranking, traffic or income promises."
+early_access: false
+enable_free_tier: true
 reviews:
   profile: "chill"
   request_changes_workflow: false
   high_level_summary: true
+  review_status: true
+  collapse_walkthrough: true
+  sequence_diagrams: false
   poem: false
   auto_review:
     enabled: true
+    auto_incremental_review: true
     drafts: false
+    ignore_title_keywords:
+      - "WIP"
+      - "[skip review]"
+  path_filters:
+    - "!**/*.min.js"
+    - "!**/*.min.css"
+    - "!**/*.lock"
+    - "!**/*.png"
+    - "!**/*.jpg"
+    - "!**/*.svg"
+    - "!vendor/**"
+    - "!node_modules/**"
   path_instructions:
     - path: "**/*.md"
-      instructions: "Check for broken links, wrong numbers, unverifiable claims and unclear English. Suggest fixes, do not nitpick style."
+      instructions: >
+        Every listed API must be genuinely free to start, with honest limits and a
+        stable official link. Flag paid-only tools listed as free, invented rate
+        limits, and advice to proxy a provider through user session cookies.
+    - path: "**/*.js"
+      instructions: >
+        Example code: flag hardcoded API keys, missing error/timeout handling, and
+        calls that would leak a key from the browser when a server call is
+        required.
+    - path: "**/*.sh"
+      instructions: >
+        Shell scripts: flag unquoted variables and any command that prints
+        credentials or tokens.
     - path: "**/*"
-      instructions: "Flag secrets or credentials in files, failing-test risks and behaviour changes without matching docs. Keep comments short and actionable."
+      instructions: >
+        Flag any secret, API key, token, password or credential in files, and any
+        instruction to paste one into chat or commit it. Credentials belong in
+        secure storage or GitHub Secrets only.
 chat:
   auto_reply: true
+knowledge_base:
+  code_guidelines:
+    enabled: true
+    filePatterns:
+      - "AGENTS.md"
+      - "AI-RULES.md"
