@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-22
+- Added `docs/free-frontend-libraries.md`: licence/stack table for anime.js, Motion, KokonutUI, Bklit UI and Manus.ai, clearly labelled as libraries/registries or paid SaaS — not free APIs — with MIT vs paid Pro/Studio/Motion+ boundaries. Linked from README; verification script now checks it.
+
 ## 0.1.0 — 2026-12-16
 Initial free release. Core registry locked from production use on ToolJet Hub (tooljethub.com, 200 free calculators):
 

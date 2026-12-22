@@ -13,6 +13,7 @@ for f in README.md LICENSE CHANGELOG.md CONTRIBUTING.md \
          docs/rejected-apis.md docs/publish-checklist.md \
          skills/api-verification/SKILL.md \
          skills/fallback-caching/SKILL.md \
+         docs/free-frontend-libraries.md \
          examples/cache-first-fetch.js examples/README.md; do
   [ -s "$f" ] || err "missing or empty: $f"
 done
@@ -60,6 +61,14 @@ grep -q "6 \* HOUR" examples/cache-first-fetch.js || err "example missing FX 6h 
 grep -q "1 \* HOUR" examples/cache-first-fetch.js || err "example missing 1h TTL"
 grep -qi "user-entered" examples/cache-first-fetch.js || err "example missing user-entered fallback"
 grep -qi "placeholder" examples/cache-first-fetch.js || err "example endpoints not marked placeholder"
+
+# 8b. Frontend-libraries doc: licence boundaries present, no fake stack claim
+for kw in "anime.js" "Motion" "KokonutUI" "Bklit" "Manus" "MIT" \
+          "Kokonut Pro is paid" "Bklit Studio is proprietary" "not APIs"; do
+  grep -qi "$kw" docs/free-frontend-libraries.md \
+    || err "free-frontend-libraries missing: $kw"
+done
+grep -q "free-frontend-libraries" README.md || err "README does not link free-frontend-libraries"
 
 # 9. Secret scan — file + line only, values never printed.
 #    tests/ is excluded: this script contains the patterns by design.

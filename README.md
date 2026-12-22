@@ -77,6 +77,7 @@ Two installable skills for AI agents (Muse, ChatGPT, Gemini, Claude and others) 
 - [docs/api-registry.md](docs/api-registry.md) — the full registry table with verified/unverified status per API.
 - [docs/caching-fallback.md](docs/caching-fallback.md) — cache TTLs, the fallback chain, badge wording, WordPress transient pseudocode.
 - [docs/rejected-apis.md](docs/rejected-apis.md) — categories we rejected and the reasoning.
+- [docs/free-frontend-libraries.md](docs/free-frontend-libraries.md) — anime.js, Motion, KokonutUI, Bklit UI and Manus.ai are libraries/registries or a paid SaaS, not free APIs; licence table (MIT free parts vs paid Pro/Studio/Motion+ boundaries) and which stack each one needs.
 - [docs/publish-checklist.md](docs/publish-checklist.md) — pre-publish checks, exact GitHub description and topics.
 - [docs/free-apis-34-tricks-agent-team-2026-12-20.md](docs/free-apis-34-tricks-agent-team-2026-12-20.md) — 34 researched free-API tricks (Google + YouTube), keyword families, agent/subagent division, nonstop-work and testing-loop rules.
 
